@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu</title>
+</head>
+<body>
+  <%- include('./partials/nav') %>
+  <h2>The Green Byte Bistro's Full Menu</h2>
+    <ul>
+        <% menu.forEach((item, index) => { %>
+            <li><h4><%= item.name %>
+                <% if (item.rating === 5) { %>
+                    ⭐
+                <% } %>
+            </h4>
+                &nbsp;&nbsp;&nbsp;&nbsp;$<%= item.price %>.&nbsp;&nbsp;&nbsp;&nbsp;
+                Rating: <%= item.rating %>.&nbsp;&nbsp;&nbsp;&nbsp;One of our <%= item.category %>.
+                <br><%= item.details %><br></li>
+        <% }); %>
+    </ul>
+</body>
+</html>

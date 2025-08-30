@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= category %></title>
+</head>
+<body>
+  <%- include('./partials/nav') %>
+  <h1><%= category.charAt(0).toUpperCase() + category.slice(1) %></h1>
+  <ul>
+    <% menuInQuestion.forEach((item, index) => { %>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <% if (item.name === 'Recursive Rigatoni') { %>
+                <img src = 'https://images.unsplash.com/photo-1734775615856-628b2194a978?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D' height="70px">
+            <% } else if (item.name === 'Quantum Quinoa Mushroom Burger') { %>
+                <img src = 'https://images.unsplash.com/photo-1683882330182-eb8f64d7231c?q=80&w=872&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D' height="70px">
+            <% } else if (item.name === 'Binary Berry Cheesecake') { %>
+                <img src = 'https://images.unsplash.com/photo-1734987408480-c2916b5386bc?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D' height="70px">
+            <% } else if (item.name === 'Pumpkin Pi Squared') { %>
+                <img src = 'https://images.unsplash.com/photo-1509461399763-ae67a981b254?q=80&w=876&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D' height="70px">
+            <% } else if (item.name === 'Fibonacci String Bean Fries') { %>
+                <img src = 'https://images.unsplash.com/photo-1723763246578-99e614b2a91b?q=80&w=1006&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D' height="70px">
+            <% } %>
+        <h2>
+            <%= item.name %>
+            <% if (item.rating === 5) { %>
+                ⭐
+            <% } %>
+        </h2>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$<%= item.price %>.
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Rating: <%= item.rating %>.
+        <br><br><%= item.details %><br><br><br></li>
+    <% }); %>
+
+</body>
+</html>

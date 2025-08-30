@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= RESTAURANT.name %></title>
+</head>
+<body>
+  <%- include('./partials/nav') %>
+  <br>
+  <img src ='https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D' width="25%">
+  <h1><%= RESTAURANT.name %></h1>
+  <h2><%= RESTAURANT.address %></h2>
+  <h3><%= RESTAURANT.phone %></h3>
+  <% if(RESTAURANT.isOpen === true) { %>
+    <h2>Yes we are open!</h2>
+  <% } else { %>
+    <h2>Sorry, we are closed.</h2>
+  <% } %>
+</body>
+</html>
